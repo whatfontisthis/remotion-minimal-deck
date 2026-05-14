@@ -50,7 +50,9 @@ export const Part02ClaudeMd: React.FC = () => {
 const TitleScene: React.FC = () => {
   return (
     <div>
-      <Eyebrow delay={2}>01 · CLAUDE.md</Eyebrow>
+      <Eyebrow delay={2}>
+        01 · <span style={{ fontSize: 38, color: "#C75000", letterSpacing: 2 }}>CLAUDE.md</span>
+      </Eyebrow>
       <Heading delay={8}>
         프로젝트의 <Underline>기억</Underline>을<br />
         적어두는 곳.

@@ -151,7 +151,9 @@ const FadeBlock: React.FC<{
 const TitleScene: React.FC = () => {
   return (
     <div>
-      <Eyebrow delay={2}>두 번째 · SUBAGENT</Eyebrow>
+      <Eyebrow delay={2}>
+        두 번째 · <span style={{ fontSize: 38, color: "#C75000", letterSpacing: 2 }}>SUBAGENT</span>
+      </Eyebrow>
       <Heading delay={8}>
         회사에 비유하면,<br />
         <Underline>전문가 팀</Underline>.

@@ -54,7 +54,9 @@ export const Part04ASkill: React.FC = () => {
 const TitleScene: React.FC = () => {
   return (
     <div>
-      <Eyebrow delay={2}>PART 03 · SKILL</Eyebrow>
+      <Eyebrow delay={2}>
+        PART 03 · <span style={{ fontSize: 38, color: "#C75000", letterSpacing: 2 }}>SKILL</span>
+      </Eyebrow>
       <Heading delay={8}>
         스킬은 <Underline>작업 매뉴얼</Underline>.
       </Heading>
